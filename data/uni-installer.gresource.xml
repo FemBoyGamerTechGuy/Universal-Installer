@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/universalinstaller">
+    <file alias="logos/fedora.png">logos/fedora.png</file>
+    <file alias="logos/debian.png">logos/debian.png</file>
+    <file alias="logos/arch.png">logos/arch.png</file>
+    <file alias="logos/generic.png">logos/generic.png</file>
+    <file alias="css/style.css">css/style.css</file>
+  </gresource>
+</gresources>

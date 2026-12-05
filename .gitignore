@@ -1,0 +1,9 @@
+build/
+builddir/
+out/
+uni-iso-build/
+*.o
+*.iso
+*.img
+.idea/
+.vscode/

@@ -1,0 +1,215 @@
+/* Universal Linux Installer — GTK4 theme
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ *
+ * A modern, dark, accent-following look. The accent colour per distro
+ * is injected by uni_app_apply_accent() as @uni_accent.
+ */
+
+/* ---------- Window & base ---------- */
+
+window {
+  background: #1d1f28;
+  color: #f2f2f7;
+}
+
+.headerbar {
+  background: #23252f;
+  border-bottom: 1px solid #33364a;
+  padding: 6px 10px;
+}
+
+.uni-title {
+  font-size: 105%;
+  font-weight: 700;
+}
+
+.uni-subtitle {
+  font-size: 90%;
+  opacity: 0.65;
+  font-weight: 400;
+}
+
+/* ---------- Distro tiles ---------- */
+
+.uni-tile {
+  background: #262a38;
+  border: 1px solid #3a3f55;
+  border-radius: 16px;
+  padding: 6px;
+  transition: all 200ms ease;
+}
+
+.uni-tile:hover {
+  background: #2c3145;
+  border-color: @uni_accent;
+}
+
+.uni-tile-selected {
+  background: #2c3145;
+  border: 2px solid @uni_accent;
+  box-shadow: 0 0 0 3px alpha(@uni_accent, 0.25);
+}
+
+.uni-tile-title {
+  font-size: 130%;
+  font-weight: 700;
+}
+
+.uni-tile-tag {
+  font-size: 85%;
+  opacity: 0.7;
+}
+
+.uni-tile-check {
+  color: @uni_accent;
+  font-size: 140%;
+  margin: 6px;
+}
+
+/* ---------- Cards & info ---------- */
+
+.card.uni-info-card {
+  background: #262a38;
+  border: 1px solid #3a3f55;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.uni-banner {
+  background: alpha(#f6c177, 0.12);
+  color: #f6c177;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.uni-banner-danger {
+  background: alpha(#e01b24, 0.12);
+  color: #ff9d9d;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+/* ---------- Forms ---------- */
+
+.uni-field-key {
+  font-weight: 600;
+}
+
+entry.error {
+  border-color: #e01b24;
+}
+
+.uni-mono {
+  font-family: monospace;
+}
+
+/* Password strength meter colours */
+.uni-strength-1 { background: #e01b24; }
+.uni-strength-2 { background: #ff9d2e; }
+.uni-strength-3 { background: #f6c177; }
+.uni-strength-4 { background: #33d17a; }
+
+/* ---------- Lists ---------- */
+
+.boxed-list > row {
+  border-radius: 10px;
+  margin: 2px 4px;
+}
+
+.boxed-list > row:hover {
+  background: #2c3145;
+}
+
+.boxed-list > row:selected {
+  background: alpha(@uni_accent, 0.22);
+  border: 1px solid @uni_accent;
+}
+
+.uni-badge-green {
+  background: alpha(#33d17a, 0.18);
+  color: #33d17a;
+  border-radius: 6px;
+  padding: 2px 8px;
+  font-size: 85%;
+}
+
+/* ---------- Drivers page ---------- */
+
+.uni-chip {
+  background: alpha(@uni_accent, 0.14);
+  color: @uni_accent;
+  border-radius: 999px;
+  padding: 3px 12px;
+  font-size: 85%;
+  font-family: monospace;
+}
+
+.uni-section-title {
+  font-size: 105%;
+  margin-top: 4px;
+}
+
+.uni-driver-note {
+  font-size: 82%;
+  opacity: 0.55;
+  font-style: italic;
+}
+
+checkbutton check {
+  border-radius: 6px;
+}
+
+/* ---------- Progress ---------- */
+
+.uni-phase {
+  font-size: 115%;
+  font-weight: 600;
+}
+
+progressbar trough {
+  border-radius: 999px;
+  background: #33364a;
+  min-height: 10px;
+}
+
+progressbar progress {
+  border-radius: 999px;
+  background: @uni_accent;
+  min-height: 10px;
+}
+
+.textview {
+  background: #171922;
+  border-radius: 10px;
+  padding: 8px;
+  font-size: 90%;
+}
+
+/* ---------- Buttons ---------- */
+
+button.uni-next {
+  padding: 8px 22px;
+  border-radius: 10px;
+  font-weight: 600;
+}
+
+button.destructive-action {
+  background: #a51d2d;
+}
+
+button.destructive-action:hover {
+  background: #c01c2e;
+}
+
+/* ---------- Scrollbars ---------- */
+
+scrollbar slider {
+  border-radius: 999px;
+  background: #454a63;
+  min-width: 8px;
+  min-height: 24px;
+}
+
+scrollbar {
+  background: transparent;
+}
